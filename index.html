@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <title>Breno Vianna | MEI - Decoração & Artigos</title>
+  <!-- Bootstrap 5 + Icons + Google Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fefaf5;
+      color: #2c2b28;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, h4, .logo-font {
+      font-family: 'Playfair Display', serif;
+    }
+    /* paleta sofisticada: tons terrosos, verde musgo, dourado */
+    :root {
+      --terracota: #c seventeen; /* ajuste manual */
+      --ouro: #b68b40;
+      --verde-musgo: #4a5d4e;
+      --areia: #ede6dc;
+      --cinza-claro: #f5f1eb;
+      --destaque: #c28b5b;
+    }
+    .bg-areia {
+      background-color: var(--areia);
+    }
+    .bg-cinza-claro {
+      background-color: var(--cinza-claro);
+    }
+    .text-ouro {
+      color: var(--ouro);
+    }
+    .text-verde-musgo {
+      color: var(--verde-musgo);
+    }
+    .btn-outline-dourado {
+      border: 1px solid var(--ouro);
+      color: var(--ouro);
+      transition: all 0.3s;
+    }
+    .btn-outline-dourado:hover {
+      background-color: var(--ouro);
+      color: white;
+    }
+    .btn-dourado {
+      background-color: var(--ouro);
+      border: none;
+      color: white;
+    }
+    .btn-dourado:hover {
+      background-color: #9e6e3a;
+      color: white;
+    }
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 1rem 2rem rgba(0,0,0,0.08);
+    }
+    .hero-section {
+      background: linear-gradient(135deg, #f8f3ea 0%, #e9dfd1 100%);
+      border-bottom: 1px solid rgba(182, 139, 64, 0.2);
+    }
+    .info-card {
+      background: white;
+      border-radius: 1.5rem;
+      border: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+      transition: all 0.2s;
+    }
+    .icon-lg {
+      font-size: 2.2rem;
+      color: var(--ouro);
+    }
+    footer a {
+      text-decoration: none;
+      color: var(--areia);
+      transition: 0.2s;
+    }
+    footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    .border-dourado {
+      border-left: 4px solid var(--ouro);
+    }
+    .badge-mei {
+      background-color: var(--verde-musgo);
+      color: white;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 40px;
+    }
+    .list-unstyled i {
+      width: 1.8rem;
+      color: var(--ouro);
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: white;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 28px;
+      line-height: 55px;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: 0.2s;
+    }
+    .whatsapp-float:hover {
+      background-color: #128C7E;
+      color: white;
+      transform: scale(1.05);
+    }
+    @media (max-width: 768px) {
+      .whatsapp-float {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+        line-height: 48px;
+        bottom: 20px;
+        right: 20px;
+      }
+    }
+    .section-title {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 2rem;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background-color: var(--ouro);
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- WHATSAPP FLUTUANTE (link real) -->
+<a href="https://wa.me/5531988019230?text=Olá%20Breno!%20Gostaria%20de%20mais%20informações%20sobre%20artigos%20e%20decorações." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold logo-font fs-3" href="#">
+      <i class="bi bi-brush text-ouro me-2"></i>Breno Vianna
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="#home">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#artigos">Artigos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#decoracoes">Decorações</a></li>
+        <li class="nav-item"><a class="nav-link" href="#empresa">Empresa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <a href="#contato" class="btn btn-dourado rounded-pill ms-lg-3 px-4">Orçamento</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO / INÍCIO -->
+<section id="home" class="hero-section py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="badge-mei d-inline-flex mb-3"><i class="bi bi-stars me-2"></i> MEI · Design & Decoração</span>
+        <h1 class="display-4 fw-bold">Transforme ambientes com <span class="text-ouro">arte e elegância</span></h1>
+        <p class="lead mt-3 text-secondary">Artigos exclusivos, peças decorativas e consultoria criativa para dar vida aos seus espaços. Criatividade e sofisticação em cada detalhe.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#artigos" class="btn btn-dourado rounded-pill px-5 py-2">Explorar Artigos</a>
+          <a href="#decoracoes" class="btn btn-outline-dourado rounded-pill px-5 py-2">Ver Decorações</a>
+        </div>
+        <div class="row mt-5">
+          <div class="col-4">
+            <i class="bi bi-gem fs-2 text-ouro"></i>
+            <p class="fw-bold mb-0">+50 produtos</p>
+            <small class="text-muted">Peças autorais</small>
+          </div>
+          <div class="col-4">
+            <i class="bi bi-truck fs-2 text-ouro"></i>
+            <p class="fw-bold mb-0">Entrega rápida</p>
+            <small class="text-muted">ES e Brasil</small>
+          </div>
+          <div class="col-4">
+            <i class="bi bi-chat-heart fs-2 text-ouro"></i>
+            <p class="fw-bold mb-0">Atendimento</p>
+            <small class="text-muted">Personalizado</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="https://placehold.co/600x500/ede6dc/b68b40?text=Decoração+&+Arte" alt="Decoração ambiente" class="img-fluid rounded-4 shadow-lg">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTIGOS SECTION -->
+<section id="artigos" class="py-5 bg-cinza-claro">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title display-6 fw-semibold">Artigos em destaque</h2>
+      <p class="text-muted mt-3">Peças exclusivas que combinam design, sustentabilidade e tendências</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm card-hover rounded-4 overflow-hidden">
+          <img src="https://placehold.co/600x400/f5f1eb/b68b40?text=Vaso+Artesanal" class="card-img-top" alt="Vaso Artesanal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-warning bg-opacity-25 text-dark px-3 py-2 rounded-pill"><i class="bi bi-tag"></i> Destaque</span>
+              <i class="bi bi-heart fs-5 text-ouro"></i>
+            </div>
+            <h5 class="card-title fw-bold">Vaso Cerâmica Terracota</h5>
+            <p class="card-text text-secondary">Peça feita à mão com esmaltação natural, ideal para plantas ou composição de centro de mesa.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fw-bold text-ouro">R$ 149,90</span>
+              <a href="#" class="text-decoration-none small text-verde-musgo">Saiba mais <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm card-hover rounded-4 overflow-hidden">
+          <img src="https://placehold.co/600x400/ede6dc/b68b40?text=Jogo+de+Taças" class="card-img-top" alt="Taças decorativas">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-light border px-3 py-2 rounded-pill"><i class="bi bi-star-fill text-warning"></i> Novo</span>
+              <i class="bi bi-handbag fs-5 text-ouro"></i>
+            </div>
+            <h5 class="card-title fw-bold">Jogo de Taças Lapidado</h5>
+            <p class="card-text text-secondary">Conjunto com 4 taças em vidro cristal, ideal para jantares especiais e decoração de mesa.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fw-bold text-ouro">R$ 279,00</span>
+              <a href="#" class="text-decoration-none small text-verde-musgo">Detalhes <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm card-hover rounded-4 overflow-hidden">
+          <img src="https://placehold.co/600x400/f0e9e0/b68b40?text=Almofada+Boho" class="card-img-top" alt="Almofada decorativa">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-secondary bg-opacity-10 text-dark px-3 py-2 rounded-pill">Mais Vendido</span>
+              <i class="bi bi-tag fs-5 text-ouro"></i>
+            </div>
+            <h5 class="card-title fw-bold">Almofada Boêmia</h5>
+            <p class="card-text text-secondary">Tecido natural com franjas, estilo boho-chic. Perfeita para sofás, camas e varandas.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <span class="fw-bold text-ouro">R$ 89,90</span>
+              <a href="#" class="text-decoration-none small text-verde-musgo">Comprar <i class="bi bi-cart-check"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="#" class="btn btn-outline-dourado rounded-pill px-5">Ver todos os artigos <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- DECORAÇÕES SECTION -->
+<section id="decoracoes" class="py-5">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-md-8">
+        <h2 class="section-title display-6 fw-semibold">Decorações exclusivas</h2>
+        <p class="text-muted">Peças únicas para transformar qualquer ambiente com personalidade e bom gosto.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <i class="bi bi-grid-3x3-gap-fill fs-1 text-ouro opacity-50"></i>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3">
+        <div class="card info-card text-center p-3 h-100">
+          <div class="mt-2"><i class="bi bi-lamp-fill icon-lg"></i></div>
+          <h5 class="mt-3 fw-bold">Luminárias Suspensas</h5>
+          <p class="small text-muted">Design em fibras naturais e metais com acabamento dourado, iluminação acolhedora.</p>
+          <span class="fw-semibold text-ouro">Sob consulta</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="card info-card text-center p-3 h-100">
+          <div class="mt-2"><i class="bi bi-flower1 icon-lg"></i></div>
+          <h5 class="mt-3 fw-bold">Quadros Botânicos</h5>
+          <p class="small text-muted">Estampas botânicas em moldura de madeira reciclada, tons terrosos e folhagens.</p>
+          <span class="fw-semibold text-ouro">R$ 179,00</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="card info-card text-center p-3 h-100">
+          <div class="mt-2"><i class="bi bi-basket icon-lg"></i></div>
+          <h5 class="mt-3 fw-bold">Cestaria Orgânica</h5>
+          <p class="small text-muted">Cestos de junco e bambu, multifuncionais para organização ou jardim vertical.</p>
+          <span class="fw-semibold text-ouro">R$ 64,90</span>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="card info-card text-center p-3 h-100">
+          <div class="mt-2"><i class="bi bi-mirror icon-lg"></i></div>
+          <h5 class="mt-3 fw-bold">Espelhos Art Deco</h5>
+          <p class="small text-muted">Espelhos com molduras geométricas, toque vintage e contemporâneo.</p>
+          <span class="fw-semibold text-ouro">R$ 299,00</span>
+        </div>
+      </div>
+    </div>
+    <!-- Frase decorativa interna -->
+    <div class="mt-5 p-4 text-center bg-areia rounded-4">
+      <i class="bi bi-quote fs-1 text-ouro opacity-75"></i>
+      <p class="fst-italic fs-5 px-lg-5 mx-lg-5">“Decoração é a arte de transformar espaços em emoções — cada peça conta uma história.”</p>
+      <p class="fw-semibold">— Breno Vianna, criador e curador</p>
+    </div>
+  </div>
+</section>
+
+<!-- INFORMAÇÕES DA EMPRESA (CNPJ, situações, capital etc) -->
+<section id="empresa" class="py-5 bg-cinza-claro">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <span class="badge bg-white text-dark border px-3 py-2 rounded-pill mb-3"><i class="bi bi-building"></i> Dados oficiais MEI</span>
+        <h2 class="display-6 fw-semibold">Breno Vianna <br> <span class="text-ouro">Empresário Individual</span></h2>
+        <p class="lead mt-3">Compromisso com arte, legalidade e excelência desde fevereiro de 2025.</p>
+        <div class="info-card p-4 mt-4">
+          <div class="d-flex mb-2"><i class="bi bi-cnpj me-3 fs-5 text-ouro"></i> <strong>CNPJ:</strong> 59.431.439/0001-11</div>
+          <div class="d-flex mb-2"><i class="bi bi-calendar-event me-3 fs-5 text-ouro"></i> <strong>Abertura:</strong> 12/02/2025 · Há 1 ano, 3 meses e 23 dias</div>
+          <div class="d-flex mb-2"><i class="bi bi-bank me-3 fs-5 text-ouro"></i> <strong>Capital Social:</strong> R$ 1.000,00</div>
+          <div class="d-flex mb-2"><i class="bi bi-check-circle-fill text-success me-3 fs-5"></i> <strong>Situação:</strong> Ativa (Cadastral 12/02/2025)</div>
+          <div class="d-flex"><i class="bi bi-file-text me-3 fs-5 text-ouro"></i> <strong>Optante MEI/Simples:</strong> Sim</div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="row h-100">
+          <div class="col-md-6">
+            <div class="info-card p-4 h-100">
+              <i class="bi bi-envelope-paper icon-lg"></i>
+              <h5 class="mt-3">Contato oficial</h5>
+              <p class="mb-1"><i class="bi bi-envelope me-2"></i> breno.vianna@hotmail.com</p>
+              <p><i class="bi bi-telephone me-2"></i> (31) 98801-9230 <br> <span class="small text-muted">Ligar / WhatsApp</span></p>
+              <a href="mailto:breno.vianna@hotmail.com" class="btn btn-sm btn-outline-dourado rounded-pill">Enviar e-mail <i class="bi bi-send"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-card p-4 h-100">
+              <i class="bi bi-geo-alt-fill icon-lg"></i>
+              <h5 class="mt-3">Localização</h5>
+              <p class="mb-0">Rua Ceará, 170 - Apt 901<br>Praia da Costa, Vila Velha - ES<br>CEP: 29101-291</p>
+              <hr>
+              <span class="badge bg-light"><i class="bi bi-building"></i> Matriz · MEI</span>
+              <p class="mt-2 small text-muted">Natureza Jurídica: Empresário (Individual)</p>
+            </div>
+          </div>
+          <div class="col-12 mt-3">
+            <div class="info-card p-3 d-flex align-items-center justify-content-between flex-wrap">
+              <span><i class="bi bi-patch-check-fill text-ouro me-2"></i> <strong>Porte:</strong> Microempreendedor Individual (MEI)</span>
+              <span><i class="bi bi-card-list me-2 text-verde-musgo"></i> Opção Simples: 12/02/2025</span>
+              <span><i class="bi bi-qr-code"></i> Regularidade Fiscal ativa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITAÇÃO E SERVIÇOS EXTRAS + CONTATO -->
+<section id="contato" class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="p-4 p-md-5 bg-white rounded-5 shadow-sm">
+          <div class="text-center mb-4">
+            <i class="bi bi-chat-dots-fill fs-1 text-ouro"></i>
+            <h3 class="mt-2 fw-bold">Fale com o artista</h3>
+            <p class="text-muted">Adoramos criar projetos personalizados, orçamentos e atendimento ágil via WhatsApp ou e-mail.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="d-flex align-items-center bg-areia p-3 rounded-4">
+                <i class="bi bi-whatsapp fs-1 text-success me-3"></i>
+                <div>
+                  <strong>WhatsApp Comercial</strong><br>
+                  <a href="https://wa.me/5531988019230" class="text-decoration-none text-dark fw-bold" target="_blank">(31) 98801-9230</a>
+                  <p class="small mb-0">Clique e converse agora</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex align-items-center bg-areia p-3 rounded-4">
+                <i class="bi bi-envelope-fill fs-1 text-secondary me-3"></i>
+                <div>
+                  <strong>E-mail profissional</strong><br>
+                  <a href="mailto:breno.vianna@hotmail.com" class="text-decoration-none">breno.vianna@hotmail.com</a>
+                  <p class="small mb-0">Respondemos em até 24h</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr class="my-4">
+          <div class="text-center">
+            <i class="bi bi-calendar-week"></i> <strong>Horário de Atendimento:</strong> Seg-Sex 9h às 18h | Sábado 9h-13h
+            <div class="mt-3">
+              <a href="https://wa.me/5531988019230" class="btn btn-dourado rounded-pill px-5 py-2 me-2 mb-2" target="_blank"><i class="bi bi-whatsapp"></i> Chamar no WhatsApp</a>
+              <a href="tel:+5531988019230" class="btn btn-outline-secondary rounded-pill px-4"><i class="bi bi-telephone"></i> Ligar agora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER COMPLETO -->
+<footer class="bg-dark text-white pt-5 pb-4 mt-4">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-5">
+        <h4 class="logo-font"><i class="bi bi-brush me-2 text-ouro"></i>Breno Vianna MEI</h4>
+        <p class="text-white-50 small">Arte, decoração e itens autorais para transformar lares e negócios com personalidade. CNPJ: 59.431.439/0001-11</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+          <a href="#" class="text-white-50"><i class="bi bi-facebook fs-5"></i></a>
+          <a href="#" class="text-white-50"><i class="bi bi-pinterest fs-5"></i></a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold">Links úteis</h6>
+        <ul class="list-unstyled">
+          <li><a href="#home" class="text-white-50 text-decoration-none">Início</a></li>
+          <li><a href="#artigos" class="text-white-50 text-decoration-none">Artigos</a></li>
+          <li><a href="#decoracoes" class="text-white-50 text-decoration-none">Decorações</a></li>
+          <li><a href="#empresa" class="text-white-50 text-decoration-none">Dados MEI</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold">Endereço e contato</h6>
+        <address class="text-white-50 small">
+          Rua Ceará, 170 - Apt 901, Praia da Costa<br>
+          Vila Velha - ES, CEP: 29101-291<br>
+          <i class="bi bi-envelope"></i> breno.vianna@hotmail.com<br>
+          <i class="bi bi-telephone"></i> (31) 98801-9230
+        </address>
+      </div>
+    </div>
+    <hr class="opacity-25">
+    <div class="text-center text-white-50 small">
+      © 2025 Breno Mendes Forel Muniz Vianna - MEI. Todos os direitos reservados. | Site institucional com Bootstrap.
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
